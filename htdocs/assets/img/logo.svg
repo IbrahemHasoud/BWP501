@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="SVU Events">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#g)"/>
+  <circle cx="64" cy="46" r="20" fill="#fff" opacity=".95"/>
+  <path d="M31 99c8-23 58-23 66 0" fill="#fff" opacity=".95"/>
+  <path d="M22 22h84v18H22z" fill="#facc15" opacity=".9"/>
+  <text x="64" y="34" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#1e3a8a">SVU</text>
+</svg>

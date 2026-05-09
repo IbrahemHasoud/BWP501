@@ -1,0 +1,85 @@
+:root {
+    --brand: #0f4c81;
+    --brand-2: #0ea5e9;
+    --accent: #f59e0b;
+    --bg: #f5f7fb;
+    --card: #ffffff;
+    --text: #172033;
+    --muted: #6b7280;
+    --border: rgba(15, 76, 129, .12);
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: background .25s ease, color .25s ease;
+}
+
+.site-header, .footer {
+    background: linear-gradient(135deg, var(--brand), #0b2447);
+    color: #fff;
+}
+
+.footer .text-muted { color: rgba(255,255,255,.72) !important; }
+.footer-link { display: block; color: rgba(255,255,255,.8); text-decoration: none; margin-bottom: .35rem; }
+.footer-link:hover { color: #fff; }
+.brand-logo { width: 44px; height: 44px; border-radius: 12px; }
+
+.hero {
+    background: radial-gradient(circle at top right, rgba(14, 165, 233, .22), transparent 35%), linear-gradient(135deg, #ffffff, #e8f4ff);
+    border-bottom: 1px solid var(--border);
+}
+
+.hero-title { font-weight: 800; color: var(--brand); }
+.hero-card { border: 0; border-radius: 24px; overflow: hidden; box-shadow: 0 18px 45px rgba(15,76,129,.15); }
+.hero-card img, .event-img { width: 100%; object-fit: cover; }
+.hero-card img { height: 360px; }
+.event-img { height: 210px; }
+.detail-img { max-height: 460px; object-fit: cover; border-radius: 24px; }
+
+.section-title { color: var(--brand); font-weight: 800; margin-bottom: 1rem; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 22px; }
+.event-card { overflow: hidden; height: 100%; transition: transform .2s ease, box-shadow .2s ease; }
+.event-card:hover { transform: translateY(-4px); box-shadow: 0 16px 35px rgba(15,76,129,.14); }
+.category-card { border: 0; color: #fff; background: linear-gradient(135deg, var(--brand-2), var(--brand)); border-radius: 22px; min-height: 110px; }
+.team-card img { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; border: 4px solid #fff; box-shadow: 0 10px 20px rgba(0,0,0,.12); }
+.toolbar { background: var(--card); border-radius: 22px; padding: 1rem; box-shadow: 0 10px 25px rgba(15,76,129,.08); }
+.form-control, .form-select { border-radius: 14px; }
+.btn { border-radius: 14px; }
+.badge { border-radius: 12px; }
+
+.gallery-img { height: 170px; object-fit: cover; border-radius: 18px; }
+.scroll-top { position: fixed; bottom: 24px; left: 24px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--accent); color: #111827; font-size: 22px; display: none; box-shadow: 0 10px 20px rgba(0,0,0,.18); z-index: 1000; }
+.scroll-top.show { display: inline-flex; align-items: center; justify-content: center; }
+
+.admin-shell { min-height: 100vh; background: var(--bg); }
+.admin-sidebar { background: #0b2447; color: #fff; }
+.admin-sidebar a { color: rgba(255,255,255,.82); text-decoration: none; display: block; padding: .75rem 1rem; border-radius: 14px; }
+.admin-sidebar a:hover, .admin-sidebar a.active { background: rgba(255,255,255,.12); color: #fff; }
+.table img { width: 90px; height: 55px; object-fit: cover; border-radius: 10px; }
+
+body.dark-mode {
+    --bg: #0b1220;
+    --card: #121a2b;
+    --text: #e5e7eb;
+    --muted: #a7b0c2;
+    --border: rgba(255,255,255,.08);
+}
+body.dark-mode .hero { background: radial-gradient(circle at top right, rgba(14, 165, 233, .16), transparent 35%), linear-gradient(135deg, #0f172a, #111827); }
+body.dark-mode .hero-title, body.dark-mode .section-title { color: #93c5fd; }
+body.dark-mode .text-muted { color: var(--muted) !important; }
+body.dark-mode .table { --bs-table-bg: var(--card); --bs-table-color: var(--text); --bs-table-border-color: var(--border); }
+body.dark-mode .modal-content { background: var(--card); color: var(--text); }
+body.dark-mode .form-control, body.dark-mode .form-select { background: #0f172a; color: var(--text); border-color: var(--border); }
+body.dark-mode .form-control::placeholder { color: #94a3b8; }
+body.dark-mode .breadcrumb, body.dark-mode .breadcrumb a { color: #cbd5e1; }
+
+[dir="ltr"] body { font-family: Arial, sans-serif; }
+[dir="ltr"] .navbar-nav { margin-left: auto !important; margin-right: 0 !important; }
+[dir="ltr"] .scroll-top { left: auto; right: 24px; }
+
+@media (max-width: 768px) {
+    .hero-card img { height: 250px; }
+    .event-img { height: 185px; }
+}
